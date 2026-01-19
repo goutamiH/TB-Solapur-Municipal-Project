@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# ML model weights
+*.h5
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# Env
+.env
