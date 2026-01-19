@@ -1,0 +1,53 @@
+/* App.css - Main application layout styles */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  min-height: calc(100vh - 70px); /* Subtract navbar height */
+}
+
+.welcome-page {
+  text-align: center;
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.welcome-page h1 {
+  color: #1e3a8a;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.welcome-page p {
+  color: #64748b;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 15px;
+  }
+  
+  .welcome-page {
+    padding: 30px 15px;
+  }
+  
+  .welcome-page h1 {
+    font-size: 2rem;
+  }
+  
+  .welcome-page p {
+    font-size: 1rem;
+  }
+}
